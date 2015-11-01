@@ -1,4 +1,4 @@
-Welcome to the dirgister wiki!
+Welcome to the DirGister wiki!
 
 # About
 DirGister is a simple directory indexer with html output
