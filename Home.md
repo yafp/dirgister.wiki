@@ -3,6 +3,8 @@ Welcome to the DirGister wiki!
 # About
 DirGister is a simple directory indexer with html output
 
+![ScreenShot](https://raw.githubusercontent.com/yafp/dirgister/master/docs/screenshot_mainui.png)
+
 # Workflow
 1. Select a source folder
 2. Select a target folder
