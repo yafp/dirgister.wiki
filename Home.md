@@ -10,4 +10,4 @@ DirGister is a simple directory indexer with html output
 2. Select a target folder
 3. Start the index creation
 
-DirGister will create an html-based index for each folders - containing file listing and links to the contained folders.
+DirGister will create an html-based index for each folder - containing file-listing and links to all contained subfolders and the related indexes.
